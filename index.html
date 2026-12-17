@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102c26">
+  <title>Merry Christmas te</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Christmas Post"><span class="brand-mark">✦</span> MERRY CHRISTMAS</a>
+    <button class="music-btn" id="musicBtn" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span><span id="musicLabel">Play song</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="intro" id="intro">
+      <p class="eyebrow"></p>
+      <h1>You’ve got a<br><em>Christmas letter.</em></h1>
+      <p class="intro-copy">A Christmas letter, wrapped up just for you.</p>
+
+      <div class="mail-card">
+        <div class="mail-stamp">✧<small>15</small></div>
+
+        <div class="password-panel" id="passwordPanel">
+          <label for="passwordInput"></label>
+          <p class="password-hint">Hint: the day we matched</p>
+          <form id="passwordForm">
+            <input id="passwordInput" type="password" inputmode="numeric" autocomplete="off"
+              placeholder="Enter password" aria-label="Enter password" required>
+            <button class="open-btn" type="submit">Unlock your letter <span>↗</span></button>
+          </form>
+          <p class="password-error" id="passwordError" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div id="unlockedContent" hidden>
+          <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open your Christmas letter">
+            <div class="envelope-back"></div>
+            <div class="letter-peek"><span>For Yanna</span><i>with warmth,</i></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="wax-seal">L</div>
+          </div>
+          <p class="mail-to">TO: <strong>YANNA</strong></p>
+          <button class="open-btn" id="openBtn" type="button">Open your letter <span>↗</span></button>
+          <p class="tiny-note">Best opened slowly, with a little music.</p>
+        </div>
+      </div>
+      <div class="decor decor-left">❄</div><div class="decor decor-right">✳</div>
+    </section>
+
+    <section class="letter-view" id="letterView" hidden>
+      <div class="letter-toolbar">
+        <button class="back-btn" id="backBtn" type="button">← Back to inbox</button>
+        <span class="date-label">A CHRISTMAS NOTE</span>
+      </div>
+      <article class="paper">
+        <div class="paper-top"><span>✦ A NOTE FOR YOU ✦</span><span class="tiny-holly">❧</span></div>
+        <h2>Hello yanna,</h2>
+        <div class="letter-body">
+          <p>Una sa lahat, I just want to say thank you. Thank you kasi nakilala kita this year, and I'm beyond grateful na nagkaroon ako ng chance na makilala ka nang mas lubos. I'm thankful for all the moments we shared, for trusting me kahit papaano, for always listening to my stories, and for being patient with me kahit ang hilig kitang asarin. I'll always appreciate those little things, more than you probably realize.</p>
+
+          <p>Just like the song "You'll Be In My Heart" I want you to know na no matter how difficult life gets, you'll always have someone who wants to make you feel safe. I want to be there sa mga happiest days mo, pero even more so sa mga araw na you feel lost, tired, or uncertain. You don't always have to pretend na okay ka kapag kasama mo ako, Yanna. You can let your guard down, be vulnerable, umiyak, or even sit in silence, and I'll still choose to stay by your side. No matter how far life takes us or how difficult things become, I hope you'll always remember na someone genuinely cares for you, believes in you, and will continue to hold you close in his heart.</p>
+
+          <p>And I know na you've been avoiding things lately, maybe even me, and I understand naman na sometimes you need space to process what you're feeling. You can distance yourself whenever you need to, and I won't immediately take it against you. I'll always try to understand where you're coming from, even when it's difficult for me to understand what's going on in your mind. I just hope na you won't feel like you have to face everything on your own. Hindi mo kailangang sarilinin lahat or piliting maging okay kapag hindi ka naman talaga okay. I want you to know na you can always be honest with me about what you're feeling, even if you don't know how to explain it.</p>
+
+          <p>And if there's one thing I want you to feel whenever you're with me, it's that you're safe, you're loved, and you're never too much. I hope you find comfort in knowing na you have someone who's willing to stay, listen, and understand you, even on the days when you can't understand yourself. I may not always know the right things to say or do, but I'll always try to make you feel that you don't have to go through everything alone. I want to be someone you can find comfort in, someone you can run to, and someone you never have to be afraid of being yourself around.</p>
+
+          <p>Maybe 15 is just an ordinary number to everyone else, pero for me, it holds a special meaning because it reminds me of you. If I could give you 15 reasons kung bakit kita nagustuhan, I would, but even 15 reasons wouldn't be enough to explain how much you mean to me. I want 15 to be more than just a number. I want it to remind us of the little moments, the memories, and all the reasons why you're someone worth choosing every single day. And someday, I hope that whenever you see the number 15, you'll remember na there's someone who sees you as someone truly special. Someone who feels lucky just to have you in his life. And that someone is me, Yanna.</p>
+
+          <p>There are so many things I want to tell you, but somehow, words never seem enough to explain how much you mean to me. I just hope that through these words, you get to understand even a little of what I feel and how much I appreciate having you in my life.</p>
+
+          <p>Merry Christmas, Yanna! I hope you have a wonderful Christmas and that the coming days bring you happiness, peace, and everything your heart deserves.</p>
+        </div>
+        <div class="signature">
+          <p>Yours truly,</p>
+          <div class="signature-name">Luis Claro Octaviano</div>
+        </div>
+        <div class="paper-bottom"><span>MADE WITH WARMTH</span><span>❄</span></div>
+      </article>
+      <p class="after-note">May your days be gentle, bright, and full of little things worth remembering.</p>
+    </section>
+  </main>
+
+  <footer><span>✦</span> MADE WITH CARE</footer>
+  <audio id="song" preload="metadata" loop>
+    <source src="assets/youll-be-in-my-heart.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>

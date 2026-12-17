@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--pine:#102c26;--pine2:#1c4035;--cream:#f7f0df;--gold:#d6b779;--red:#a64c43;--ink:#273b32}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 30%,#285044 0%,#17382f 43%,#0c211d 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,6vw,88px);border-bottom:1px solid #ffffff18;position:relative;z-index:2}
+.brand{font-size:11px;letter-spacing:.2em;color:#e9ddbd;text-decoration:none;font-weight:700}.brand-mark{color:var(--gold);font-size:18px;margin-right:8px}
+.music-btn,.back-btn{background:transparent;border:1px solid #d6c69a66;color:#f3e9d0;border-radius:30px;padding:10px 16px;font:500 12px 'DM Sans';cursor:pointer;transition:.25s}
+.music-btn:hover,.back-btn:hover{background:#ffffff12;border-color:var(--gold)}
+.music-icon{color:var(--gold);font-size:17px;margin-right:8px;vertical-align:-1px}
+main{position:relative;min-height:calc(100vh - 126px);padding:54px 20px 70px;display:flex;justify-content:center}
+.intro{text-align:center;width:min(100%,760px);position:relative;animation:rise .9s ease both}
+.eyebrow,.date-label,.gift-heading{font-size:9px;letter-spacing:.25em;color:#d8c28e;font-weight:700}
+h1{font:500 clamp(42px,7vw,76px)/1.06 'Playfair Display',serif;letter-spacing:-.04em;margin:18px 0 12px;color:#fff8e9}
+h1 em{color:#dfc58d;font-weight:500}
+.intro-copy{color:#d3ddcfb8;font-size:13px;letter-spacing:.03em;margin:0}
+.mail-card{width:min(100%,390px);margin:42px auto 0;padding:24px 28px 22px;background:#f5eddb;border-radius:4px;color:var(--ink);box-shadow:0 22px 65px #06140f77;position:relative}
+.mail-card:before{content:"";position:absolute;inset:7px;border:1px solid #b6a77e66;pointer-events:none}
+.mail-stamp{position:absolute;right:39px;top:37px;width:46px;height:52px;border:1px dashed #b69d68;color:#a58a54;display:flex;align-items:center;justify-content:center;font-size:20px;transform:rotate(5deg)}
+.mail-stamp small{position:absolute;bottom:3px;font-size:6px;letter-spacing:.12em}
+.envelope{width:220px;height:145px;margin:20px auto 15px;position:relative;cursor:pointer;perspective:700px;filter:drop-shadow(0 10px 9px #26372b33);outline:none}
+.envelope-back{position:absolute;inset:0;background:#d8c6a1;border-radius:3px}
+.letter-peek{position:absolute;z-index:1;left:13px;right:13px;top:7px;height:118px;background:#fffaf0;color:#445448;display:flex;flex-direction:column;align-items:center;justify-content:center;font:16px 'Playfair Display';transition:transform .65s ease}
+.letter-peek i{font-size:12px;color:#9c8055;margin-top:5px}
+.envelope-front{position:absolute;inset:0;z-index:3;background:linear-gradient(145deg,#b85f51,#9c453e);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.envelope-flap{position:absolute;inset:0;z-index:4;background:#c87967;clip-path:polygon(0 0,100% 0,50% 67%);transform-origin:top;transition:transform .55s ease;backface-visibility:hidden}
+.wax-seal{position:absolute;z-index:5;left:50%;top:57%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#e0c58e;color:#8c483d;display:grid;place-items:center;font:600 16px 'Playfair Display';box-shadow:0 2px 4px #54251f66}
+.envelope.open .envelope-flap{transform:rotateX(180deg);z-index:0}.envelope.open .letter-peek{transform:translateY(-65px)}
+.mail-to{font-size:9px;letter-spacing:.2em;color:#8a806b;margin:14px 0 17px}.mail-to strong{color:#33473b}
+.open-btn{border:0;background:var(--pine2);color:#fff5df;padding:13px 22px;border-radius:2px;font:600 11px 'DM Sans';letter-spacing:.08em;cursor:pointer;transition:.2s}
+.open-btn:hover{background:#2c5b49;transform:translateY(-2px)}.open-btn span{color:var(--gold);margin-left:15px;font-size:15px}
+.tiny-note{font:italic 11px 'Playfair Display';color:#92866d;margin:15px 0 0}
+.decor{position:absolute;color:#d8c28e77;font-size:45px}.decor-left{left:2%;top:55%}.decor-right{right:2%;top:27%;font-size:34px}
+.letter-view{width:min(100%,760px);animation:rise .7s ease both}
+.letter-toolbar{display:flex;justify-content:space-between;align-items:center;margin:0 0 18px;gap:15px}
+.back-btn{padding:9px 13px}.date-label{font-size:8px}
+.paper{background:var(--cream);color:var(--ink);padding:clamp(27px,6vw,58px) clamp(24px,7vw,72px) 28px;box-shadow:0 22px 70px #06140f77;position:relative}
+.paper:before{content:"";position:absolute;inset:12px;border:1px solid #c8b990;pointer-events:none}
+.paper-top,.paper-bottom{display:flex;justify-content:space-between;align-items:center;color:#9a8050;font-size:8px;letter-spacing:.2em;font-weight:700}
+.tiny-holly{font-size:22px;color:#8a9a72}
+.paper h2{font:600 32px 'Playfair Display';margin:36px 0 23px;color:#263e32}
+.letter-body{font:15px/1.9 'Playfair Display',serif;color:#465449}
+.letter-body p{margin:0 0 19px}
+.signature{margin:0 0 35px}.signature p{font:italic 15px 'Playfair Display';margin:0 0 4px;color:#596b58}
+.signature-name{font:italic 27px 'Playfair Display';color:#8e5148}
+.paper-bottom{border-top:1px solid #d7cdb7;padding-top:15px;font-size:7px}
+.after-note{text-align:center;color:#e5d8b6;font:italic 15px 'Playfair Display';margin:25px 0 0}
+footer{text-align:center;padding:22px 10px 28px;color:#b7c3b0a8;font-size:8px;letter-spacing:.2em}footer span{color:var(--gold);padding:0 10px}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.flake{position:absolute;top:-15px;color:#fff;opacity:.65;animation:fall linear infinite;text-shadow:0 0 7px #fff}
+.ambient{position:fixed;width:300px;height:300px;border-radius:50%;filter:blur(90px);opacity:.12;pointer-events:none}.ambient-one{background:#d4b66e;top:20%;left:-180px}.ambient-two{background:#8a453e;bottom:0;right:-180px}
+[hidden]{display:none!important}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:560px){.topbar{height:65px;padding:0 17px}.brand{font-size:9px}.music-btn{padding:8px 11px;font-size:10px}main{padding:42px 15px 50px}.mail-card{margin-top:32px;padding:20px 20px}.decor{display:none}.letter-toolbar{align-items:flex-start;flex-direction:column}.date-label{align-self:flex-end;margin-top:-28px}.paper{padding:34px 25px 24px}.paper h2{font-size:28px;margin-top:29px}.letter-body{font-size:14px;line-height:1.85}.signature-name{font-size:24px}}
+.letter-body p { margin-bottom: 22px; }
+@media (max-width: 560px) { .letter-body p { margin-bottom: 19px; } }
+
+.password-panel { position:relative; z-index:1; padding:24px 5px 12px; }
+.password-panel label { display:block; color:#33473b; font:600 15px 'Playfair Display',serif; margin-bottom:8px; }
+.password-hint { color:#8a806b; font:italic 12px 'Playfair Display',serif; margin:0 0 17px; }
+.password-panel form { display:flex; flex-direction:column; align-items:center; gap:12px; }
+.password-panel input { width:min(100%,245px); padding:12px 14px; border:1px solid #c9b98f; border-radius:2px; background:#fffaf0; color:#273b32; text-align:center; font:500 13px 'DM Sans',sans-serif; letter-spacing:.16em; outline:none; }
+.password-panel input:focus { border-color:#9c8055; box-shadow:0 0 0 3px #d6b77933; }
+.password-error { min-height:16px; margin:10px 0 0; color:#a64c43; font-size:11px; }
+#unlockedContent { position:relative; z-index:1; }
